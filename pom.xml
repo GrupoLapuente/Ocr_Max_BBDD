@@ -34,7 +34,7 @@
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>10.2.4.jre11</version>
+            <version>12.2.1.jre11</version>
         </dependency>
 
         <!-- Lombok para evitar escribir getters y setters -->
@@ -63,6 +63,12 @@
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
             <version>8.2.0</version>
+            <scope>runtime</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.google.protobuf</groupId>
+            <artifactId>protobuf-java</artifactId>
+            <version>3.25.9</version>
             <scope>runtime</scope>
         </dependency>
 
